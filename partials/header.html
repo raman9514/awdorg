@@ -1,155 +1,151 @@
-<!doctype html>
-<html lang="en">
-
-<head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>AnythingWilldo.org</title>
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" />
-    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet" />
-
-    <link rel="stylesheet" href="../assets/css/header.css">
-
-</head>
- 
-<body>
-    <header class="top-bar">
-        <div class="container-fluid px-lg-5">
-            <div class="d-flex align-items-center justify-content-between">
-
-                <!-- LEFT SIDE -->
-                <div class="d-flex align-items-center gap-3">
-                    <a href="mailto:info@anythingwilldo.org" class="contact-link">
-                        <i class="fas fa-envelope"></i> info@anythingwilldo.org
-                    </a>
-
-                    <a href="tel:+919811301101" class="contact-link">
-                        <i class="fas fa-mobile-alt"></i> +91-98113 01101
-                    </a>
-
-                    <div class="fcra-text text-center d-none d-lg-block">
-                    <span>FCRA No: 231662112<br></span>
-                    <span>REG. NO: U85300DL2020NPL367989</span>
-                </div>
-                </div>
-
-                <!-- RIGHT SIDE -->
-            <div class="col-md-4 d-flex align-items-center gap-3 justify-content-end topbar-buttons">
-                <a href="#" class="sos-btn">Fundraise With Us</a>
-                <a href="#" class="btn btn-light btn-sm fw-bold text-danger px-3">Donate Now</a>
-                <a href="#" class="btn btn-light btn-sm fw-bold text-danger px-3">Volunteer Now</a>
+<!-- TOP BAR -->
+<div class="top-bar">
+    <div class="container-fluid px-lg-5">
+        <div class="top-bar__inner">
+            <!-- LEFT SIDE -->
+            <div class="top-bar__contact">
+                <a href="mailto:info@anythingwilldo.org" class="top-bar__contact-link">
+                    <i class="fas fa-envelope"></i> info@anythingwilldo.org
+                </a>
+                <a href="tel:+919811301101" class="top-bar__contact-link">
+                    <i class="fas fa-mobile-alt"></i> +91-98113 01101
+                </a>
             </div>
 
-        </div>
-    </header>
+            <!-- CENTER (Registration/FCRA) -->
+            <div class="top-bar__registration">
+                <span>FCRA No: 231662112</span> | 
+                <span>REG. NO: U85300DL2020NPL367989</span>
+            </div>
 
-    <nav class="navbar navbar-expand-lg navbar-light bg-white border-bottom py-3">
-        <div class="container-fluid px-lg-5">
-            <a class="navbar-brand d-flex align-items-center" href="index.html">
-                <img src="..\assets\img\awdorg-foundation-logo.png" alt="Logo" />
-                <div class="brand-text-container">
-                    <span class="brand-main-text">AWDORG Foundation<br></span>
-                    <span class="brand-sub-text">(ANYTHING WILL DO)</span>
-                </div>
-            </a>
-
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
-                <span class="navbar-toggler-icon"></span>
-            </button>
-
-            <div class="collapse navbar-collapse" id="mainNav">
-                <ul class="navbar-nav ms-auto">
-                    <li class="nav-item dropdown">
-                        <a class="nav-link dropdown-toggle" href="#">Who we are</a>
-
-                        <ul class="dropdown-menu">
-                            <li><a class="dropdown-item" href="logo_story.html">Our Logo Story</a></li>
-                            <li><a class="dropdown-item" href="about.html">About Us</a></li>
-                            <li><a class="dropdown-item" href="executive_members.html">Executive Members</a></li>
-                            <li><a class="dropdown-item" href="executive_committee.html">Executive Committee</a></li>
-                            <li><a class="dropdown-item" href="faculties.html">Our Fuculty</a></li>
-                            <li><a class="dropdown-item" href="supporters.html">Our Supporters</a></li>
-                            <li><a class="dropdown-item" href="#">Our Partners</a></li>
-                            <li><a class="dropdown-item" href="volunteers.html">Our Volunteers</a></li>
-                        </ul>
-                    </li>
-                    <li class="nav-item dropdown">
-                        <a class="nav-link dropdown-toggle" href="#">Our Initiatives</a>
-                        <ul class="dropdown-menu">
-                            <li class="submenu">
-                                <a class="dropdown-item" href="#">Project<i>educate</i></a>
-                                <ul class="dropdown-menu child-menu">
-                                    <li><a class="dropdown-item" href="projecte_educate_center.html">Project Educate Center(PEC™)</a></li>
-                                    <li><a class="dropdown-item" href="#">Students</a></li>
-                                    <li><a class="dropdown-item" href="#">Master Classes</a></li>
-                                    <li><a class="dropdown-item" href="#">Individual Projects</a></li>
-                                    <li><a class="dropdown-item" href="#">Faculties</a></li>
-                                    <li><a class="dropdown-item" href="#">Upcoming Request</a></li>
-
-                                    <li><a class="dropdown-item" href="#">PEC Catalogue</a></li>
-                                </ul>
-                            </li>
-                            <li><a class="dropdown-item" href="projectpro.html">Project<i>pro</i></a></li>
-                            <li><a class="dropdown-item" href="#">Project<i>life</i></a></li>
-                            <li><a class="dropdown-item" href="#">Project<i>ration</i></a></li>
-                            <li><a class="dropdown-item" href="#">Project<i>Milkyway</i></a></li>
-                            <li><a class="dropdown-item" href="#">Project<i>feedme</i></a></li>
-                            <li><a class="dropdown-item" href="#">Project<i>employ</i></a></li>
-                            <li><a class="dropdown-item" href="#">Project<i>elevate</i></a></li>
-                        </ul>
-                    </li>
-                    <li class="nav-item dropdown">
-                        <a class="nav-link dropdown-toggle" href="#">News & Stories</a>
-                        <ul class="dropdown-menu">
-                            <li><a class="dropdown-item" href="#">Photo Gallery</a></li>
-                            <li><a class="dropdown-item" href="#">Video Gallery</a></li>
-
-                            <!-- Media with Submenu -->
-                            <li class="dropdown-submenu">
-                                <a class="dropdown-item dropdown-toggle" href="#">Media Release</a>
-                                <ul class="dropdown-menu">
-                                    <li><a class="dropdown-item" href="#">Print</a></li>
-                                    <li><a class="dropdown-item" href="#">Internet</a></li>
-                                    <li><a class="dropdown-item" href="#">TV</a></li>
-                                    <li><a class="dropdown-item" href="#">Radio</a></li>
-                                </ul>
-                            </li>
-
-                            <li><a class="dropdown-item" href="#">Appreciation / Credential</a></li>
-                        </ul>
-                    </li>
-
-                    <li class="nav-item dropdown">
-                        <a class="nav-link dropdown-toggle" href="#">Resource</a>
-                        <ul class="dropdown-menu">
-                            <li><a class="dropdown-item" href="#">Transparency</a></li>
-                            <li><a class="dropdown-item" href="#">Annual Reports</a></li>
-                            <li><a class="dropdown-item" href="#">Audit Reorts</a></li>
-                            <li><a class="dropdown-item" href="#">News Latters</a></li>
-                            <li>
-                                <a class="dropdown-item" href="#">Main Catlog</a>
-                            </li>
-                        </ul>
-                    </li>
-                    <li class="nav-item dropdown">
-                        <a class="nav-link dropdown-toggle" href="#">How To Help</a>
-                        <ul class="dropdown-menu">
-                            <li><a class="dropdown-item" href="">Fundraise With Us</a></li>
-                            <li><a class="dropdown-item" href="">Active Fundrasing Compaign</a></li>
-                            <li><a class="dropdown-item" href="">Recent Conclude Compaign</a></li>
-                            <li><a class="dropdown-item" href="">Sponser A Center</a></li>
-                            <li><a class="dropdown-item" href="">Sponser A Project</a></li>
-                            <li><a class="dropdown-item" href="">Sponser A Kid</a></li>
-                        </ul>
-                    </li>
-                    <li class="nav-item"><a class="nav-link" href="#">Blog</a></li>
-                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
-                </ul>
+            <!-- RIGHT SIDE -->
+            <div class="top-bar__actions d-none d-md-flex">
+                <a href="#" class="btn-top">Fundraise With Us</a>
+                <a href="#" class="btn-top">Volunteer Now</a>
+                <a href="#" class="btn-top active"><i class="fas fa-heart me-1"></i> Donate Now</a>
             </div>
         </div>
-    </nav>
-    </header>
-</body>
+    </div>
+</div>
 
-</html>
+<!-- MAIN NAVBAR -->
+<nav class="navbar navbar-expand-lg header-nav">
+    <div class="container-fluid px-lg-5">
+        
+        <!-- BRAND -->
+        <a class="navbar-brand" href="index.html">
+            <img src="assets/img/awdorg-foundation-logo.png" alt="AWDORG Foundation Logo" width="60" height="60" />
+            <div class="brand-text">
+                <span class="brand-text__main">AWDORG Foundation</span>
+                <span class="brand-text__sub">(ANYTHING WILL DO)</span>
+            </div>
+        </a>
+
+        <!-- MOBILE TOGGLER -->
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <!-- NAV LINKS -->
+        <div class="collapse navbar-collapse" id="mainNav">
+            <ul class="navbar-nav ms-auto align-items-lg-center">
+                
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" id="navWhoWeAre" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                        Who we are
+                    </a>
+                    <ul class="dropdown-menu border-0 shadow-sm" aria-labelledby="navWhoWeAre">
+                        <li><a class="dropdown-item" href="logo_story.html">Our Logo Story</a></li>
+                        <li><a class="dropdown-item" href="about.html">About Us</a></li>
+                        <li><a class="dropdown-item" href="executive_members.html">Executive Members</a></li>
+                        <li><a class="dropdown-item" href="executive_committee.html">Executive Committee</a></li>
+                        <li><a class="dropdown-item" href="faculties.html">Our Faculty</a></li>
+                        <li><a class="dropdown-item" href="supporters.html">Our Supporters</a></li>
+                        <li><a class="dropdown-item" href="#">Our Partners</a></li>
+                        <li><a class="dropdown-item" href="volunteers.html">Our Volunteers</a></li>
+                    </ul>
+                </li>
+
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" id="navInitiatives" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                        Our Initiatives
+                    </a>
+                    <ul class="dropdown-menu border-0 shadow-sm" aria-labelledby="navInitiatives">
+                        <li class="dropdown-submenu dropdown">
+                            <a class="dropdown-item dropdown-toggle" href="#">Project <i>educate</i></a>
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" href="projecte_educate_center.html">Project Educate Center (PEC™)</a></li>
+                                <li><a class="dropdown-item" href="#">Students</a></li>
+                                <li><a class="dropdown-item" href="#">Master Classes</a></li>
+                                <li><a class="dropdown-item" href="#">Individual Projects</a></li>
+                                <li><a class="dropdown-item" href="#">Faculties</a></li>
+                                <li><a class="dropdown-item" href="#">Upcoming Request</a></li>
+                                <li><a class="dropdown-item" href="#">PEC Catalogue</a></li>
+                            </ul>
+                        </li>
+                        <li><a class="dropdown-item" href="projectpro.html">Project <i>pro</i></a></li>
+                        <li><a class="dropdown-item" href="#">Project <i>life</i></a></li>
+                        <li><a class="dropdown-item" href="#">Project <i>ration</i></a></li>
+                        <li><a class="dropdown-item" href="#">Project <i>Milkyway</i></a></li>
+                        <li><a class="dropdown-item" href="#">Project <i>feedme</i></a></li>
+                        <li><a class="dropdown-item" href="#">Project <i>employ</i></a></li>
+                        <li><a class="dropdown-item" href="#">Project <i>elevate</i></a></li>
+                    </ul>
+                </li>
+
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" id="navNewsStories" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                        News & Stories
+                    </a>
+                    <ul class="dropdown-menu border-0 shadow-sm" aria-labelledby="navNewsStories">
+                        <li><a class="dropdown-item" href="#">Photo Gallery</a></li>
+                        <li><a class="dropdown-item" href="#">Video Gallery</a></li>
+                        <li class="dropdown-submenu dropdown">
+                            <a class="dropdown-item dropdown-toggle" href="#">Media Release</a>
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" href="#">Print</a></li>
+                                <li><a class="dropdown-item" href="#">Internet</a></li>
+                                <li><a class="dropdown-item" href="#">TV</a></li>
+                                <li><a class="dropdown-item" href="#">Radio</a></li>
+                            </ul>
+                        </li>
+                        <li><a class="dropdown-item" href="#">Appreciation / Credential</a></li>
+                    </ul>
+                </li>
+
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" id="navResource" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                        Resource
+                    </a>
+                    <ul class="dropdown-menu border-0 shadow-sm" aria-labelledby="navResource">
+                        <li><a class="dropdown-item" href="#">Transparency</a></li>
+                        <li><a class="dropdown-item" href="#">Annual Reports</a></li>
+                        <li><a class="dropdown-item" href="#">Audit Reports</a></li>
+                        <li><a class="dropdown-item" href="#">Newsletters</a></li>
+                        <li><a class="dropdown-item" href="#">Main Catalog</a></li>
+                    </ul>
+                </li>
+
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" id="navHowToHelp" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                        How To Help
+                    </a>
+                    <ul class="dropdown-menu border-0 shadow-sm" aria-labelledby="navHowToHelp">
+                        <li><a class="dropdown-item" href="#">Fundraise With Us</a></li>
+                        <li><a class="dropdown-item" href="#">Active Fundraising Campaign</a></li>
+                        <li><a class="dropdown-item" href="#">Recent Conclude Campaign</a></li>
+                        <li><a class="dropdown-item" href="#">Sponsor A Center</a></li>
+                        <li><a class="dropdown-item" href="#">Sponsor A Project</a></li>
+                        <li><a class="dropdown-item" href="#">Sponsor A Kid</a></li>
+                    </ul>
+                </li>
+
+                <li class="nav-item"><a class="nav-link" href="#">Blog</a></li>
+                <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+
+                <!-- CTA BUTTON -->
+                
+            </ul>
+        </div>
+    </div>
+</nav>

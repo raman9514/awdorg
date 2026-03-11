@@ -429,98 +429,256 @@
 
 // ── Activity Section ────────────────────────
 .activity-section {
-    padding: $spacing-xl 0;
-    background-color: $color-primary;
+    padding: $spacing-3xl 0;
+    background-color: #fcfcfc;
+
+    .activity-header {
+        text-align: center;
+        max-width: 700px;
+        margin: 0 auto;
+    }
+
+    .activity-label {
+        font-size: $font-size-xs;
+        font-weight: $font-weight-semi;
+        text-transform: uppercase;
+        letter-spacing: 2.5px;
+        color: $color-primary;
+        margin-bottom: $spacing-xs;
+    }
+
+    .activity-title {
+        color: $color-text-main;
+        font-size: clamp(2rem, 5vw, 3.5rem);
+        font-weight: $font-weight-black;
+        margin-bottom: $spacing-sm;
+    }
+
+    .activity-title-underline {
+        width: 80px;
+        height: 4px;
+        background: linear-gradient(90deg, $color-primary, $color-primary-bright);
+        margin: 0 auto;
+        border-radius: 2px;
+    }
 }
 
-.container {
-    text-align: center;
+#activityCarousel {
+    .carousel-inner {
+        border-radius: $radius-lg;
+
+        img {
+            height: clamp(300px, 50vh, 500px);
+            object-fit: cover;
+            filter: brightness(0.85);
+        }
+    }
+
+    .carousel-caption {
+        background: rgba(0, 0, 0, 0.4);
+        backdrop-filter: blur(4px);
+        border-radius: $radius-lg;
+        padding: $spacing-md;
+        bottom: $spacing-xl;
+        max-width: 60%;
+        left: 50%;
+        transform: translateX(-50%);
+
+        h5 {
+            font-size: $font-size-md;
+            font-weight: $font-weight-bold;
+            margin-bottom: $spacing-xs;
+        }
+
+        p {
+            font-size: $font-size-sm;
+            margin-bottom: 0;
+            opacity: 0.9;
+        }
+    }
+
+    .carousel-indicators {
+        bottom: $spacing-md;
+
+        button {
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+            margin: 0 6px;
+            background-color: rgba($color-white, 0.5);
+            border: 2px solid transparent;
+
+            &.active {
+                background-color: $color-white;
+                border-color: $color-primary;
+            }
+        }
+    }
+
+    .carousel-control-prev,
+    .carousel-control-next {
+        width: 10%;
+        opacity: 0;
+        transition: opacity $transition-base;
+
+        &:hover {
+            opacity: 1;
+        }
+    }
+
+    &:hover {
+
+        .carousel-control-prev,
+        .carousel-control-next {
+            opacity: 0.7;
+        }
+    }
 }
 
-.activity-title {
-    color: $color-white;
-    font-size: 64px;
-    font-weight: $font-weight-semi;
-    margin-bottom: $spacing-lg;
-}
+@media (max-width: $breakpoint-md) {
+    .activity-section {
+        padding: $spacing-xl 0;
+    }
 
-.main-image {
-    max-width: 100%;
-    height: auto;
-    border-radius: $radius-none;
+    #activityCarousel {
+        .carousel-caption {
+            max-width: 85%;
+            padding: $spacing-sm;
+
+            h5 {
+                font-size: $font-size-sm;
+            }
+
+            p {
+                font-size: 0.75rem;
+            }
+        }
+    }
 }
 
 
 // ── Course Section ──────────────────────────
-.offer-list li {
-    position: relative;
-    padding-left: $spacing-md;
-    margin-bottom: 8px;
+.course-section {
+    padding: $spacing-4xl 0;
+    background-color: $color-bg-white;
 
-    &::before {
-        content: "•";
-        color: $color-primary;
-        font-weight: bold;
-        display: inline-block;
-        width: 1em;
-        margin-left: -1em;
+    &__content {
+        @media (min-width: $breakpoint-lg) {
+            padding-right: $spacing-xl;
+        }
     }
-}
 
-.text-danger {
-    color: $color-primary !important;
-}
+    &__badge {
+        .badge {
+            font-size: 0.75rem;
+            letter-spacing: 1px;
+            font-weight: $font-weight-bold;
+        }
+    }
 
-.course-section strong {
-    color: $color-text-main;
-}
+    &__subtitle {
+        font-size: 1.1rem;
+        text-transform: uppercase;
+        letter-spacing: 2px;
+    }
 
-.course-btn .enroll-btn {
-    background-color: $color-primary !important;
-    border: none;
-    border-radius: $radius-md;
-    position: relative;
-    width: $btn-width;
-    height: $btn-height;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    overflow: hidden;
-    transition: transform $transition-fast, background-color $transition-fast;
-}
+    &__title {
+        color: $color-text-main;
+        line-height: 1.2;
+    }
 
-.enroll-btn {
-    span {
+    &__text {
+        color: $color-text-muted;
+    }
+
+    &__image-wrapper {
+        transition: transform $transition-smooth;
+
+        &:hover {
+            transform: scale(1.02);
+
+            .image-overlay-gradient {
+                opacity: 0.3;
+            }
+        }
+
+        img {
+            display: block;
+            transition: transform $transition-smooth;
+        }
+    }
+
+    .image-overlay-gradient {
         position: absolute;
-        color: $color-white;
-        transition: opacity 0.25s ease, transform 0.25s ease;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: linear-gradient(to bottom, transparent, rgba(0, 0, 0, 0.4));
+        opacity: 0.2;
+        transition: opacity $transition-base;
     }
+
+    &__footer {
+        border-color: rgba($color-border, 0.5) !important;
+    }
+}
+
+// Course List Styles
+.course-list {
+    &__item {
+        font-size: 1.05rem;
+        color: $color-text-light;
+
+        i {
+            font-size: 1.2rem;
+        }
+    }
+}
+
+// Enroll Button Modern
+.enroll-btn-modern {
+    background-color: $color-primary;
+    border: none;
+    padding: 14px 32px;
+    font-size: 1.1rem;
+    font-weight: $font-weight-bold;
+    border-radius: 50px;
+    color: $color-white;
+    transition: all $transition-base;
+    box-shadow: 0 4px 15px rgba($color-primary, 0.3);
 
     &:hover {
-        transform: scale(1.05);
+        background-color: $color-primary-dark;
+        color: $color-white;
+        transform: translateY(-3px);
+        box-shadow: 0 8px 25px rgba($color-primary, 0.4);
+    }
 
-        .default-text {
-            opacity: 0;
-            transform: translateY(-10px);
-        }
-
-        .hover-text {
-            opacity: 1;
-            transform: translateY(0);
-            font-size: 20px;
-            letter-spacing: 2px;
-        }
+    &:active {
+        transform: translateY(-1px);
     }
 }
 
-.default-text {
-    opacity: 1;
-    transform: translateY(0);
-}
+@media (max-width: $breakpoint-md) {
+    .course-section {
+        padding: $spacing-2xl 0;
+        text-align: center;
 
-.hover-text {
-    opacity: 0;
-    transform: translateY(10px);
+        &__content {
+            padding-right: 0;
+        }
+
+        .course-list__item {
+            justify-content: center;
+        }
+
+        &__cta {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+    }
 }
 
 
@@ -542,90 +700,139 @@
 }
 
 
-// ── Gallery Section ─────────────────────────
-.gallery-container {
-    display: flex;
-    width: 100%;
-    height: $gallery-height;
-    margin: 0;
-}
+// ── Edu Centers Section ───────────────────────
+.edu-centers-section {
+    background-color: #f4f6f9;
 
-.card {
-    position: relative;
-    flex: 1;
-    border-radius: $radius-none;
-    overflow: hidden;
-    cursor: pointer;
-    transition: flex $transition-slow, transform $transition-base;
-
-    img {
-        width: 100%;
-        height: 100%;
-        object-fit: cover;
-        border-radius: $radius-none;
-        transition: transform $transition-slow;
+    &__underline {
+        width: 60px;
+        height: 4px;
+        background-color: $color-primary;
+        border-radius: 2px;
     }
 
-    &:hover {
-        flex: 2.2;
+    &__btn {
+        padding: 12px 28px;
+        font-weight: $font-weight-semi;
+        border-radius: 50px;
+        transition: transform $transition-fast, box-shadow $transition-fast;
+
+        &.btn-primary {
+            background-color: $color-primary;
+            border-color: $color-primary;
+
+            &:hover {
+                background-color: $color-primary-dark;
+                border-color: $color-primary-dark;
+                transform: translateY(-2px);
+                box-shadow: 0 4px 15px rgba($color-primary, 0.3);
+            }
+        }
+
+        &.btn-outline-dark {
+            &:hover {
+                transform: translateY(-2px);
+                box-shadow: 0 4px 15px rgba(#000, 0.1);
+            }
+        }
+    }
+}
+
+// ── Edu Gallery  ──────────────────────────────
+.edu-gallery {
+    display: flex;
+    width: 100%;
+    height: 400px;
+    margin: 0;
+
+    &__item {
+        position: relative;
+        flex: 1;
+        overflow: hidden;
+        cursor: pointer;
+        transition: flex $transition-slow, transform $transition-base;
 
         img {
-            transform: none;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform $transition-slow;
         }
 
-        .info {
-            opacity: 1;
+        &::after {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(to top, rgba(0, 0, 0, 0.9) 0%, transparent 60%);
+            opacity: 0.7;
+            transition: opacity $transition-base;
+        }
+
+        &:hover {
+            flex: 2.5;
+
+            img {
+                transform: scale(1.05);
+            }
+
+            &::after {
+                opacity: 0.9;
+            }
+
+            .edu-gallery__info {
+                opacity: 1;
+                transform: translateY(0);
+            }
         }
     }
-}
 
-.info {
-    position: absolute;
-    bottom: 0;
-    left: 0;
-    width: 100%;
-    padding: $spacing-md;
-    background: linear-gradient(transparent, rgba(0, 0, 0, 0.8));
-    color: $color-white;
-    opacity: 0;
-    transition: opacity $transition-smooth;
-    pointer-events: none;
-
-    h3 {
-        margin: 0;
-        font-size: 24px;
-    }
-
-    p {
-        margin: $spacing-xs 0 0;
-        font-size: 14px;
-    }
-}
-
-
-// ── Button Row ──────────────────────────────
-.button-row {
-    display: flex;
-    justify-content: center;
-    gap: $spacing-md;
-
-    .btn {
-        background-color: $color-primary;
-        border: none;
-        border-radius: $radius-sm;
-        width: $btn-width;
-        height: $btn-height;
-        display: inline-flex;
-        align-items: center;
-        justify-content: center;
+    &__info {
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        width: 100%;
+        padding: $spacing-xl $spacing-md $spacing-md;
         color: $color-white;
-        text-decoration: none;
-        transition: background-color $transition-fast;
+        opacity: 0;
+        transform: translateY(15px);
+        transition: all $transition-smooth;
+        z-index: 2;
+
+        h3 {
+            margin: 0;
+            font-size: 1.5rem;
+            font-weight: $font-weight-bold;
+            text-shadow: 0 2px 4px rgba(0, 0, 0, 0.5);
+        }
+
+        p {
+            margin: $spacing-xs 0 0;
+            font-size: 0.9rem;
+            opacity: 0.9;
+        }
     }
 }
 
-.btn:hover {
-    background-color: $color-primary-dark;
+@media (max-width: $breakpoint-md) {
+    .edu-gallery {
+        flex-direction: column;
+        height: auto;
+
+        &__item {
+            height: 250px;
+            flex: none;
+
+            &:hover {
+                flex: none;
+            }
+
+            .edu-gallery__info {
+                opacity: 1;
+                transform: translateY(0);
+                background: linear-gradient(to top, rgba(0, 0, 0, 0.9) 0%, transparent 100%);
+            }
+        }
+    }
 }
 
 
@@ -638,59 +845,93 @@
     background-position: center;
     background-attachment: fixed;
     color: $color-white;
-    text-align: center;
     overflow: hidden;
 
-    .overlay {
+    &__overlay {
         position: absolute;
         inset: 0;
-        background: $color-bg-overlay;
-        z-index: $z-content;
+        background: rgba(0, 0, 0, 0.7);
+        z-index: 1;
     }
 
-    .container,
-    .container-fluid {
+    &__title {
+        font-size: clamp(2rem, 5vw, 3rem);
+        font-weight: $font-weight-black;
+        position: relative;
+        z-index: 2;
+        text-transform: uppercase;
+        letter-spacing: 2px;
+
+        &::after {
+            content: '';
+            display: block;
+            width: 80px;
+            height: 4px;
+            background: $color-primary;
+            margin: 20px auto 0;
+            border-radius: 2px;
+        }
+    }
+
+    .container {
         position: relative;
         z-index: 2;
     }
 }
 
-.section-title {
-    font-size: $font-size-xl;
-    font-weight: $font-weight-black;
-    margin-bottom: 50px;
-    text-transform: capitalize;
-}
-
 .impact-grid {
     display: grid;
-    grid-template-columns: repeat(4, 1fr);
-    gap: $spacing-2xl $spacing-md;
-}
+    grid-template-columns: repeat(3, 1fr);
+    gap: $spacing-3xl;
 
-.num-wrapper {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    font-size: $font-size-xl;
-    font-weight: $font-weight-heavy;
-    line-height: 1;
-    color: $color-primary-bright;
-    opacity: 1;
-    text-shadow: $shadow-sm;
+    @media (max-width: $breakpoint-lg) {
+        grid-template-columns: repeat(2, 1fr);
+    }
 
-    .plus,
-    .currency {
-        margin-left: 2px;
+    @media (max-width: $breakpoint-sm) {
+        grid-template-columns: 1fr;
     }
 }
 
-.label {
-    font-size: $font-size-base;
-    font-weight: $font-weight-semi;
-    margin-top: $spacing-sm;
-    color: $color-white;
-    opacity: 0.95;
+.impact-item {
+    text-align: center;
+    padding: $spacing-lg;
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(5px);
+    border-radius: $radius-lg;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    transition: transform $transition-base, background $transition-base;
+
+    &:hover {
+        transform: translateY(-10px);
+        background: rgba(255, 255, 255, 0.1);
+    }
+
+    &__number-wrapper {
+        font-size: clamp(2.5rem, 6vw, 4rem);
+        font-weight: $font-weight-black;
+        color: $color-primary-bright;
+        line-height: 1;
+        margin-bottom: $spacing-xs;
+        display: flex;
+        justify-content: center;
+        align-items: baseline;
+    }
+
+    &__plus {
+        font-size: 0.6em;
+        margin-left: 2px;
+    }
+
+    &__label {
+        font-size: $font-size-base;
+        font-weight: $font-weight-semi;
+        color: $color-white;
+        text-transform: uppercase;
+        letter-spacing: 1px;
+        margin-bottom: 0;
+        opacity: 0.9;
+    }
 }
 
 

@@ -6,8 +6,18 @@
 @use 'variables' as *;
 @use 'responsive' as *;
 @use 'header' as *;
-
-
+@use 'footer' as *;
+@use 'activities' as *;
+@use 'supporters' as *;
+@use 'about' as *;
+@use 'logo' as *;
+@use 'executive_members' as *;
+@use 'executive_committee' as *;
+@use 'faculties' as *;
+@use 'supporters' as *;
+@use 'volunteers' as *;
+@use 'contact' as *;
+@use 'project_educate' as *;
 
 //////////// INDEX PAGE SCSS ////////////////
 // ── Hero Section ────────────────────────────
@@ -445,13 +455,25 @@
         letter-spacing: 2.5px;
         color: $color-primary;
         margin-bottom: $spacing-xs;
+        display: inline-block;
+
+        &::after {
+            content: '';
+            display: block;
+            width: 40px;
+            height: 3px;
+            background: linear-gradient(90deg, $color-primary, $color-primary-bright);
+            border-radius: 2px;
+            margin: 6px auto 0;
+        }
     }
 
     .activity-title {
-        color: $color-text-main;
-        font-size: clamp(2rem, 5vw, 3.5rem);
+
+        font-size: clamp(1.6rem, 3vw, 2.4rem);
         font-weight: $font-weight-black;
-        margin-bottom: $spacing-sm;
+        color: $color-text-main;
+        // margin-bottom: $spacing-sm;
     }
 
     .activity-title-underline {
@@ -577,14 +599,32 @@
     }
 
     &__subtitle {
-        font-size: 1.1rem;
+        font-size: $font-size-xs;
+        font-weight: $font-weight-semi;
+        color: #ab0302 !important;
         text-transform: uppercase;
-        letter-spacing: 2px;
+        letter-spacing: 2.5px;
+        // color: $color-primary;
+        margin-bottom: $spacing-xs;
+        display: inline-block;
+
+        &::after {
+            content: '';
+            display: block;
+            width: 40px;
+            height: 3px;
+            background: linear-gradient(90deg, $color-primary, $color-primary-bright);
+            border-radius: 2px;
+            margin: 6px auto 0;
+        }
     }
 
     &__title {
+        // color: $color-text-main;
+        // line-height: 1.2;
+        font-size: clamp(1.6rem, 3vw, 2.4rem);
+        font-weight: $font-weight-black;
         color: $color-text-main;
-        line-height: 1.2;
     }
 
     &__text {

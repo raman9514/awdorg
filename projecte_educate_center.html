@@ -5,18 +5,20 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>AWDORG Foundation - contact</title>
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
-    <link rel="stylesheet" href="assets/css/project_educate_center.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet" />
+
+    <link rel="stylesheet" href="assets/scss/style.css" />
 </head>
 
 <body>
-    <section class="volunteers">
+    <section class="pec-section">
         <div id="header"></div>
-        <div class="hero-section"></div>
+        <div class="pec-hero-section"></div>
 
-        <div class="main-card">
-            <div class="container pt-2">
+        <div class="pec-main-card">
+            <div class="container pt-4">
                 <h1 class="header-title">"Education is the Way Forward”</h1>
                 <h5>Each one teaches one. This is an initiative that strongly believes that age is not a limit for those
                     who
@@ -26,9 +28,8 @@
                     <button type="submit" class="btn btn-submit">How it Works</button>
                 </div>
             </div>
-            </form>
-        </div>
-        </div>
+       
+
         <div class="main-section">
             <div class="row g-4">
 
@@ -41,15 +42,12 @@
                 <div class="col-md-6">
                     <div class="video-container-fluid">
                         <div class="video-box shadow-sm">
-                            <div class="video-box shadow-sm"
-                                style="background-image: url('https://img.youtube.com/vi/TObvCT533Bw/maxresdefault.jpg'); background-size: cover;">
-                                <iframe
-                                    src="https://www.youtube.com/embed/TObvCT533Bw?rel=0&modestbranding=0&controls=1&showinfo=1"
-                                    title="Project Educate Center" frameborder="0"
-                                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                                    allowfullscreen>
-                                </iframe>
-                            </div>
+                            <iframe
+                                src="https://www.youtube.com/embed/TObvCT533Bw?rel=0&modestbranding=0&controls=1&showinfo=1"
+                                title="Project Educate Center" frameborder="0"
+                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                                allowfullscreen loading="lazy">
+                            </iframe>
                         </div>
                         <a href="#" class="watch-link">Watch in English</a>
                     </div>
@@ -71,7 +69,7 @@
                 </div>
             </div>
         </div>
-
+    
         <div class="container">
             <div class="header-line">
                 <h2 class="fw-normal">Our Project Educate Centers List</h2>
@@ -151,24 +149,58 @@
                 </div>
             </div>
         </div>
-
-        <div class="d-flex justify-content-center my-4 nav-info-line">
-            <span>Project Educate Center</span>
-            <span class="separator">|</span>
-            <span>Individual Cases</span>
-            <span class="separator">|</span>
-            <span>PROJECTpro</span>
         </div>
+        
 
-        <div class="main-card">
-            <div class="container pt-2">
-                <h1 class="header-title">Our Project Educate Centers</h1>
+            <div class="pec-main-card mt-5 pt-1">
+                <ul class="nav nav-tabs justify-content-center my-4 nav-info-line" id="pecTabs" role="tablist">
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link active" id="educate-tab" data-bs-toggle="tab" data-bs-target="#educate-tab-pane" type="button" role="tab" aria-controls="educate-tab-pane" aria-selected="true">Project Educate Center</button>
+                    </li>
+                    <li class="nav-item separator">|</li>
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link" id="cases-tab" data-bs-toggle="tab" data-bs-target="#cases-tab-pane" type="button" role="tab" aria-controls="cases-tab-pane" aria-selected="false">Individual Cases</button>
+                    </li>
+                    <li class="nav-item separator">|</li>
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link" id="pro-tab" data-bs-toggle="tab" data-bs-target="#pro-tab-pane" type="button" role="tab" aria-controls="pro-tab-pane" aria-selected="false">PROJECTpro</button>
+                    </li>
+                </ul>
+
+                <div class="tab-content" id="pecTabContent">
+                    <!-- Project Educate Center Tab -->
+                    <div class="tab-pane fade show active" id="educate-tab-pane" role="tabpanel" aria-labelledby="educate-tab" tabindex="0">
+                        <div class="container pt-2">
+                            <h1 class="header-title">Our Project Educate Centers</h1>
+                        </div>
+                        <div class="container pt-4">
+                            <div class="row g-4" id="pecContainer"></div>
+                        </div>
+                    </div>
+                    
+                    <!-- Individual Cases Tab -->
+                    <div class="tab-pane fade" id="cases-tab-pane" role="tabpanel" aria-labelledby="cases-tab" tabindex="0">
+                        <div class="container pt-2">
+                            <h1 class="header-title">Individual Cases</h1>
+                        </div>
+                        <div class="container pt-4">
+                            <p class="text-center text-muted my-5">Content for Individual Cases will appear here.</p>
+                        </div>
+                    </div>
+
+                    <!-- PROJECTpro Tab -->
+                    <div class="tab-pane fade" id="pro-tab-pane" role="tabpanel" aria-labelledby="pro-tab" tabindex="0">
+                        <div class="container pt-2">
+                            <h1 class="header-title">PROJECTpro</h1>
+                        </div>
+                        <div class="container pt-4">
+                            <p class="text-center text-muted my-5">Content for PROJECTpro will appear here.</p>
+                        </div>
+                    </div>
+                </div>
             </div>
-        </div>
 
-        <div class="container">
-            <div class="row g-4" id="pecContainer"></div>
-        </div>
+
     </section>
 
     <div id="footer"></div>

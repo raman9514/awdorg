@@ -1,0 +1,171 @@
+// ============================================
+// FOOTER COMPONENT - AWD ORG FOUNDATION
+// ============================================
+@use 'variables' as *;
+
+.footer {
+    color: $color-white;
+    font-family: $font-primary;
+    background: linear-gradient(rgba(139, 0, 0, 0.95), rgba(139, 0, 0, 0.267)),
+        url("../img/footer-bg.jpg") center/cover no-repeat fixed;
+
+    &__main {
+        padding: $spacing-4xl 0 $spacing-2xl;
+    }
+
+    &__column {
+        @media (max-width: $breakpoint-md) {
+            margin-bottom: $spacing-xl;
+        }
+    }
+
+    &__logo {
+        max-width: 180px;
+        // filter: brightness(0) invert(1);
+    }
+
+    &__description {
+        font-size: $font-size-xs;
+        line-height: $font-size-md;
+        opacity: 0.8;
+    }
+
+    &__socials {
+        display: flex;
+        gap: $spacing-md;
+
+        a {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 36px;
+            height: 36px;
+            border-radius: 50%;
+            background: rgba($color-white, 0.1);
+            color: $color-white;
+            transition: $transition-base;
+
+            &:hover {
+                background: $color-white;
+                color: $color-primary;
+                transform: translateY(-3px);
+            }
+        }
+    }
+
+    &__title {
+        font-size: $font-size-md;
+        font-weight: $font-weight-bold;
+        margin-bottom: $spacing-lg;
+        position: relative;
+        padding-bottom: $spacing-sm;
+
+        &::after {
+            content: '';
+            position: absolute;
+            left: 0;
+            bottom: 0;
+            width: 40px;
+            height: 2px;
+            background: $color-white;
+            opacity: 0.5;
+        }
+
+        @media (min-width: $breakpoint-md) {
+            &.text-md-end::after {
+                left: auto;
+                right: 0;
+            }
+        }
+    }
+
+    &__links {
+        li {
+            margin-bottom: $spacing-sm;
+
+            a {
+                color: rgba($color-white, 0.8);
+                text-decoration: none;
+                font-size: $font-size-xs;
+                transition: $transition-fast;
+
+                &:hover {
+                    color: $color-white;
+                    padding-left: 5px;
+                }
+            }
+        }
+    }
+
+    &__tabs {
+        border-bottom: 1px solid rgba($color-white, 0.2);
+
+        .nav-link {
+            color: rgba($color-white, 0.6);
+            border: none;
+            padding: $spacing-sm $spacing-md;
+            font-size: $font-size-xs;
+            font-weight: $font-weight-bold;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+
+            &.active {
+                background: none;
+                color: $color-white;
+                border-bottom: 2px solid $color-white;
+            }
+
+            &:hover:not(.active) {
+                color: rgba($color-white, 0.9);
+            }
+        }
+    }
+
+    &__bank-list {
+        li {
+            font-size: $font-size-xs;
+            margin-bottom: $spacing-xs;
+            opacity: 0.9;
+
+            strong {
+                font-weight: $font-weight-bold;
+                color: $color-white;
+            }
+        }
+    }
+
+    &__paypal {
+        font-size: $font-size-xs;
+
+        span {
+            font-weight: $font-weight-bold;
+            text-decoration: underline;
+        }
+    }
+
+    &__qr-img {
+        max-width: 140px;
+        border-radius: $radius-md;
+        padding: $spacing-xs;
+        background: $color-white;
+    }
+
+    &__bottom {
+        background: rgba(0, 0, 0, 0.2);
+    }
+
+    &__tax-info {
+        p {
+            line-height: 1.6;
+        }
+    }
+
+    &__copyright {
+        font-size: $font-size-xs;
+        opacity: 0.8;
+
+        a:hover {
+            text-decoration: underline !important;
+        }
+    }
+}

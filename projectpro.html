@@ -7,26 +7,33 @@
     <title>AWDORG Foundation - contact</title>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
-    <link rel="stylesheet" href="assets/css/projectpro.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="assets/scss/style.css" />
 </head>
 
 <body>
-    <section class="volunteers">
+    <section class="projectpro-section">
         <div id="header"></div>
-        <div class="hero-section"></div>
+        <div class="projectpro-hero-section"></div>
 
-        <div class="main-card">
+        <div class="projectpro-main-card">
             <div class="container pt-5 text-center">
                 <h5>Under this project our highly skilled professional volunteers with expertise in various backgrounds
                     and from different parts of the world, are contributing by imparting knowledge remotely through
                     online sessions and workshops to help individuals who are facing professional challenges to upgrade
-                    their skills.</h5 </form>
+                    their skills.</h5>
+            </div>
+             <div class="container mt-5">
+                <div id="card-container" class="row g-4"></div>
             </div>
         </div>
 
-        <div class="container my-5">
-            <div id="card-container" class="row g-4"></div>
-        </div>
+       
+    </section>
+
+    <div id="footer"></div>
 
         <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
         <script src="js/include.js"></script>
@@ -56,7 +63,7 @@ const container = document.getElementById('card-container');
 masterclasses.forEach(item => {
     const cardHTML = `
         <div class="col-12 col-sm-6 col-md-4 col-lg-3 mb-4">
-            <div class="card card-fixed bg-transparent">
+            <div class="card card-fixed bg-transparent border-0">
                 <div class="img-container shadow-sm">
                     <img src="${item.img}" alt="${item.name}">
                 </div>

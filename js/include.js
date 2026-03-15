@@ -1,7 +1,7 @@
 document.addEventListener("DOMContentLoaded", () => {
 
     // HEADER
-    fetch("partials/header.html")
+    fetch("/partials/header.html")
         .then(res => res.text())
         .then(data => {
             document.getElementById("header").innerHTML = data;
@@ -9,7 +9,7 @@ document.addEventListener("DOMContentLoaded", () => {
         });
 
     // FOOTER
-    fetch("partials/footer.html")
+    fetch("/partials/footer.html")
         .then(res => res.text())
         .then(data => {
             document.getElementById("footer").innerHTML = data;

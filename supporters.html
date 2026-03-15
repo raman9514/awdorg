@@ -9,7 +9,7 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" />
     <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet" />
 
-    <link rel="stylesheet" href="assets/scss/style.css" />
+    <link rel="stylesheet" href="/assets/scss/style.css" />
 </head>
 
 <body>
@@ -24,37 +24,7 @@
                     <h2>Our Supporters</h2>
                 </div>
 
-                <div class="team-grid">
-
-                    <div class="member">
-                        <div class="member-card">
-                            <img src="assets/img/faculties/shilpa-teacher.jpg">
-                        </div>
-                        <div class="member-info">
-                            <h3>Shilpa</h3>
-                            <p class="role">Computer Faculty</p>
-                        </div>
-                    </div>
-
-                    <div class="member">
-                        <div class="member-card">
-                            <img src="assets/img/faculties/jaspreet.jpg">
-                        </div>
-                        <div class="member-info">
-                            <h3>Jaspreet Bhamrah</h3>
-                            <p class="role">Computer Faculty</p>
-                        </div>
-                    </div>
-
-                    <div class="member">
-                        <div class="member-card">
-                            <img src="assets/img/faculties/janvi.jpg">
-                        </div>
-                        <div class="member-info">
-                            <h3>Janvi Patidar</h3>
-                            <p class="role">Computer Faculty</p>
-                        </div>
-                    </div>
+                <div class="team-grid" id="card-container">
                 </div>
 
             </div>
@@ -64,7 +34,190 @@
     <div id="footer"></div>
 
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
-    <script src="js/include.js"></script>
+    <script src="/js/include.js"></script>
+    <script>
+        // 1. Your data - Just add more objects here!
+        const masterclasses = [
+            {
+                "image": "/assets/img/supporters/acp-chanakyapuri.png",
+                "profileTitle": "ACP - Shweta k",
+                "profileDesignation": "Chanakya Puri, New Delhi"
+            },
+            {
+                "image": "/assets/img/supporters/31.png",
+                "profileTitle": "Vartika Srivastava",
+                "profileDesignation": "USA"
+            },
+            {
+                "image": "/assets/img/supporters/29.png",
+                "profileTitle": "Dr. Kanika Monga",
+                "profileDesignation": "USA"
+            },
+            {
+                "image": "/assets/img/supporters/28.png",
+                "profileTitle": "Andrea Syrtash",
+                "profileDesignation": "New York"
+            },
+            {
+                "image": "/assets/img/supporters/27.png",
+                "profileTitle": "Dr. Nilay Nirupam",
+                "profileDesignation": "UAE"
+            },
+            {
+                "image": "/assets/img/supporters/26.png",
+                "profileTitle": "Jasvinder Sohal",
+                "profileDesignation": "Canada"
+            },
+            {
+                "image": "/assets/img/supporters/25.png",
+                "profileTitle": "Ajaya Gummadi",
+                "profileDesignation": "USA"
+            },
+            {
+                "image": "/assets/img/supporters/24.png",
+                "profileTitle": "Vipul Pandhi",
+                "profileDesignation": "INDIA"
+            },
+            {
+                "image": "/assets/img/supporters/23.png",
+                "profileTitle": "Dr. Prerna Kohli",
+                "profileDesignation": "Gurgaon"
+            },
+            {
+                "image": "/assets/img/supporters/22.png",
+                "profileTitle": "Rj Simran K Sethi",
+                "profileDesignation": "BIG FM"
+            },
+            {
+                "image": "/assets/img/supporters/21.png",
+                "profileTitle": "Shara Ashraf",
+                "profileDesignation": "New Delhi"
+            },
+            {
+                "image": "/assets/img/supporters/20.png",
+                "profileTitle": "Harry Sandhu",
+                "profileDesignation": "Melbourne"
+            },
+            {
+                "image": "/assets/img/supporters/19.png",
+                "profileTitle": "Bharath Bhaskar",
+                "profileDesignation": "North Carolina"
+            },
+            {
+                "image": "/assets/img/supporters/18.png",
+                "profileTitle": "Rj Divya",
+                "profileDesignation": "Radio City"
+            },
+            {
+                "image": "/assets/img/supporters/17.png",
+                "profileTitle": "Rj Ginnie",
+                "profileDesignation": "Radio City"
+            },
+            {
+                "image": "/assets/img/supporters/16.png",
+                "profileTitle": "Shibani Kashyap",
+                "profileDesignation": "Mumbai"
+            },
+            {
+                "image": "/assets/img/supporters/15.png",
+                "profileTitle": "Shreya Narayan",
+                "profileDesignation": "Mumbai"
+            },
+            {
+                "image": "/assets/img/supporters/14.png",
+                "profileTitle": "Reefat Rasool",
+                "profileDesignation": "New Delhi"
+            },
+            {
+                "image": "/assets/img/supporters/13.png",
+                "profileTitle": "Kanupriya Dhandharia",
+                "profileDesignation": "Gurgaon"
+            },
+            {
+                "image": "/assets/img/supporters/12.png",
+                "profileTitle": "Mukul Agarwal",
+                "profileDesignation": "Gurgaon"
+            },
+            {
+                "image": "/assets/img/supporters/11.png",
+                "profileTitle": "Mrs. Kaur",
+                "profileDesignation": "Faridabad"
+            },
+            {
+                "image": "/assets/img/supporters/10.png",
+                "profileTitle": "Raj Sharma",
+                "profileDesignation": "Gurgaon"
+            },
+            {
+                "image": "/assets/img/supporters/9.png",
+                "profileTitle": "Pragya Anand",
+                "profileDesignation": "Delhi"
+            },
+            {
+                "image": "/assets/img/supporters/8.png",
+                "profileTitle": "Rudrani Chettri",
+                "profileDesignation": "Transgender Activist"
+            },
+            {
+                "image": "/assets/img/supporters/7.png",
+                "profileTitle": "Sanjeev Sarna",
+                "profileDesignation": "New Delhi"
+            },
+            {
+                "image": "/assets/img/supporters/6.png",
+                "profileTitle": "Mani Ratan Singh",
+                "profileDesignation": "Pondichery"
+            },
+            {
+                "image": "/assets/img/supporters/5.png",
+                "profileTitle": "Eish Singhal",
+                "profileDesignation": "New Delhi"
+            },
+            {
+                "image": "/assets/img/supporters/4.png",
+                "profileTitle": "Vikrant Prasher",
+                "profileDesignation": "Jodhpur IPS deepak yadav"
+            },
+            {
+                "image": "/assets/img/supporters/3.png",
+                "profileTitle": "Anjitha Chepyala",
+                "profileDesignation": "Telangana"
+            },
+            {
+                "image": "/assets/img/supporters/31-1.png",
+                "profileTitle": "Deepak Yadav",
+                "profileDesignation": "New Delhi"
+            },
+            {
+                "image": "/assets/img/supporters/2.png",
+                "profileTitle": "Priyal Bhardwaj",
+                "profileDesignation": "New Delhi"
+            },
+            {
+                "image": "/assets/img/supporters/1.png",
+                "profileTitle": "Rj Nitin",
+                "profileDesignation": "BIG FM"
+            }
+            ];
+
+        // 2. The function to build the cards
+        const container = document.getElementById('card-container');
+
+        masterclasses.forEach(item => {
+            const cardHTML = `
+            <div class="member">
+                <div class="member-card p-2">
+                    <img src="${item.image}">
+                </div>
+                <div class="member-info">
+                    <h3>${item.profileTitle}</h3>
+                    <p class="role">${item.profileDesignation}</p>
+                </div>
+            </div>
+        `;
+            container.innerHTML += cardHTML;
+        });
+    </script>
 </body>
 
 </html>

@@ -466,14 +466,11 @@
                 <p class="activity-label">Our Partners</p>
                 <h2 class="activity-title text-dark">Our Supporters</h2>
             </div>
-            
-            <div class="supporters-section__grid">
-                <!-- Replace these with actual supporter logos -->
-                <img src="assets/img/awd-black-logo.webp" alt="Partner 1" class="supporters-section__logo">
-                <img src="assets/img/awdorg-foundation-logo.png" alt="Partner 2" class="supporters-section__logo">
-                <img src="assets/img/logo_detail.png" alt="Partner 3" class="supporters-section__logo">
-                <img src="assets/img/paytm-1-raj7mhkr2r7dff5vfidhv0hudby18ptftk7inlwcbg.jpg" alt="Partner 4" class="supporters-section__logo">
-                <img src="assets/img/awd-black-logo.webp" alt="Partner 5" class="supporters-section__logo">
+        </div>
+        
+        <div class="slider-container">
+            <div class="logo-track" id="supporter-track">
+                <!-- Logos will be dynamically loaded here via JS -->
             </div>
         </div>
     </section>
@@ -483,6 +480,340 @@
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
     <script src="js/script.js"></script>
     <script src="js/include.js"></script>
+    <script>
+        // ── Impact Counter Animation ────────────────────────────
+        const counters = document.querySelectorAll('.impact-item__number');
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    const counter = entry.target;
+                    const target = +counter.dataset.target;
+                    const duration = 2000;
+                    const step = target / (duration / 16);
+                    let current = 0;
+
+                    const timer = setInterval(() => {
+                        current += step;
+                        if (current >= target) {
+                            counter.textContent = target.toLocaleString();
+                            clearInterval(timer);
+                        } else {
+                            counter.textContent = Math.floor(current).toLocaleString();
+                        }
+                    }, 16);
+
+                    observer.unobserve(counter);
+                }
+            });
+        }, { threshold: 0.5 });
+
+        counters.forEach(counter => observer.observe(counter));
+    </script>
+    <script>
+        const supporter_company = [
+  {
+    "src": "data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%20210%20140%22%3E%3C/svg%3E",
+    "name": "Siec india"
+  },
+  {
+    "src": "data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%20210%20140%22%3E%3C/svg%3E",
+    "name": "Adfactors-PR"
+  },
+  {
+    "src": "https://www.anythingwilldo.org/wp-content/uploads/2025/10/Omega.jpg",
+    "name": "Omega Hotel"
+  },
+  {
+    "src": "https://www.anythingwilldo.org/wp-content/uploads/2025/10/Nehru-World-School.png",
+    "name": "Nehru World School"
+  },
+  {
+    "src": "https://www.anythingwilldo.org/wp-content/uploads/2026/01/Taj-hotel-logo.png",
+    "name": "Taj Hotel"
+  },
+  {
+    "src": "https://www.anythingwilldo.org/wp-content/uploads/2025/09/ms.jpg",
+    "name": "Microsoft"
+  },
+  {
+    "src": "https://www.anythingwilldo.org/wp-content/uploads/2025/09/adobe.jpg",
+    "name": "Adobe"
+  },
+  {
+    "src": "https://www.anythingwilldo.org/wp-content/uploads/2025/08/twilio.webp",
+    "name": "Twilio"
+  },
+  {
+    "src": "https://www.anythingwilldo.org/wp-content/uploads/2025/08/premas.webp",
+    "name": "Premas Life Sciences"
+  },
+  {
+    "src": "https://www.anythingwilldo.org/wp-content/uploads/2025/03/awd-appsoleut.jpg",
+    "name": "Appsoleut Games"
+  },
+  {
+    "src": "https://www.anythingwilldo.org/wp-content/uploads/2025/01/jims.png",
+    "name": "Jims Kalkaji"
+  },
+  {
+    "src": "https://www.anythingwilldo.org/wp-content/uploads/2024/08/salescode.png",
+    "name": "Sales Code"
+  },
+  {
+    "src": "https://www.anythingwilldo.org/wp-content/uploads/2024/04/niit-foundation-awd.png",
+    "name": "NIIT Foundation"
+  },
+  {
+    "src": "https://www.anythingwilldo.org/wp-content/uploads/2024/02/dilli-durbar.jpg",
+    "name": "Dilli Durbar"
+  },
+  {
+    "src": "https://www.anythingwilldo.org/wp-content/uploads/2023/11/cashify.jpg",
+    "name": "Cashify"
+  },
+  {
+    "src": "https://www.anythingwilldo.org/wp-content/uploads/2024/01/ezma-awd.jpg",
+    "name": "EZMA"
+  },
+  {
+    "src": "https://www.anythingwilldo.org/wp-content/uploads/2023/11/ipc-awd-logo.jpg",
+    "name": "IPC"
+  },
+  {
+    "src": "https://www.anythingwilldo.org/wp-content/uploads/2023/08/iindopinion.jpg",
+    "name": "IInd Opinion"
+  },
+  {
+    "src": "https://www.anythingwilldo.org/wp-content/uploads/2023/06/brize.jpg",
+    "name": "Brize Air Coolers"
+  },
+  {
+    "src": "https://www.anythingwilldo.org/wp-content/uploads/2023/04/forvia-hella.jpg",
+    "name": "Forvia"
+  },
+  {
+    "src": "https://www.anythingwilldo.org/wp-content/uploads/2023/09/mlnc.jpg",
+    "name": "Motilal Nehru College"
+  },
+  {
+    "src": "https://www.anythingwilldo.org/wp-content/uploads/2023/06/impulse.jpg",
+    "name": "Impulse"
+  },
+  {
+    "src": "https://www.anythingwilldo.org/wp-content/uploads/2023/06/beondx.jpg",
+    "name": "Beondx"
+  },
+  {
+    "src": "https://www.anythingwilldo.org/wp-content/uploads/2025/03/meliorte.jpg",
+    "name": "Meliorate"
+  },
+  {
+    "src": "https://www.anythingwilldo.org/wp-content/uploads/2023/02/voiceforthedeprived.jpg",
+    "name": "Voice For The Deprived"
+  },
+  {
+    "src": "https://www.anythingwilldo.org/wp-content/uploads/2023/02/waltrav-awd.jpg",
+    "name": "Waltrav"
+  },
+  {
+    "src": "https://www.anythingwilldo.org/wp-content/uploads/2023/02/jcbl.jpg",
+    "name": "JCBL Limited"
+  },
+  {
+    "src": "https://www.anythingwilldo.org/wp-content/uploads/2023/02/54airstrorespartgurugram-awd.jpg",
+    "name": "54 Air Stores Park"
+  },
+  {
+    "src": "https://www.anythingwilldo.org/wp-content/uploads/2023/09/10-para.jpg",
+    "name": "10 SF Para (Special Forces)"
+  },
+  {
+    "src": "https://www.anythingwilldo.org/wp-content/uploads/2023/03/Reckweg-1.jpg",
+    "name": "Dr. Reckeweg & Co."
+  },
+  {
+    "src": "https://www.anythingwilldo.org/wp-content/uploads/2023/04/Maitreyi.jpg",
+    "name": "Maitreyi College"
+  },
+  {
+    "src": "https://www.anythingwilldo.org/wp-content/uploads/2025/10/IAC-logo.png",
+    "name": "IAC Technology"
+  },
+  {
+    "src": "https://www.anythingwilldo.org/wp-content/uploads/2023/02/agencyeleven100-awd.jpg",
+    "name": "Agency Eleven 100"
+  },
+  {
+    "src": "https://www.anythingwilldo.org/wp-content/uploads/2023/02/wakalmaartisanjewelry-awd.jpg",
+    "name": "VVAKALMA"
+  },
+  {
+    "src": "https://www.anythingwilldo.org/wp-content/uploads/2023/02/alt-awd.jpg",
+    "name": "Apparel & Leather Pvt Ltd"
+  },
+  {
+    "src": "https://www.anythingwilldo.org/wp-content/uploads/2023/02/arra-awd.jpg",
+    "name": "ARRA"
+  },
+  {
+    "src": "https://www.anythingwilldo.org/wp-content/uploads/2023/02/ashimatheatre-awd.jpg",
+    "name": "Asmita Theatre"
+  },
+  {
+    "src": "https://www.anythingwilldo.org/wp-content/uploads/2023/02/awwa-awd.jpg",
+    "name": "Army Wives Welfare Association"
+  },
+  {
+    "src": "https://www.anythingwilldo.org/wp-content/uploads/2023/02/bacati-awd.jpg",
+    "name": "Bacati"
+  },
+  {
+    "src": "https://www.anythingwilldo.org/wp-content/uploads/2023/02/bestlife-awd.jpg",
+    "name": "Bestlife"
+  },
+  {
+    "src": "https://www.anythingwilldo.org/wp-content/uploads/2023/02/imprint.jpg",
+    "name": "Imprint"
+  },
+  {
+    "src": "https://www.anythingwilldo.org/wp-content/uploads/2023/02/infrasport.jpg",
+    "name": "Infra Sports"
+  },
+  {
+    "src": "https://www.anythingwilldo.org/wp-content/uploads/2023/02/delhipolice-awd.jpg",
+    "name": "Delhi Police"
+  },
+  {
+    "src": "https://www.anythingwilldo.org/wp-content/uploads/2023/02/grace-internation.jpg",
+    "name": "Grace International"
+  },
+  {
+    "src": "https://www.anythingwilldo.org/wp-content/uploads/2023/02/expro-awd.jpg",
+    "name": "Expro Event & Exhibits"
+  },
+  {
+    "src": "https://www.anythingwilldo.org/wp-content/uploads/2023/02/gte-awd.jpg",
+    "name": "Garment Technology Expo"
+  },
+  {
+    "src": "https://www.anythingwilldo.org/wp-content/uploads/2023/02/shaxncafe-awd.jpg",
+    "name": "Shax n Cafe"
+  },
+  {
+    "src": "https://www.anythingwilldo.org/wp-content/uploads/2023/02/hariyanapolice-awd.jpg",
+    "name": "Haryana Police"
+  },
+  {
+    "src": "https://www.anythingwilldo.org/wp-content/uploads/2023/02/indianredcrosssociety-awd.jpg",
+    "name": "Indian Red Cross Society"
+  },
+  {
+    "src": "https://www.anythingwilldo.org/wp-content/uploads/2023/02/perfectbtread-awd.jpg",
+    "name": "Perfect Bread"
+  },
+  {
+    "src": "https://www.anythingwilldo.org/wp-content/uploads/2023/02/triaz-awd.jpg",
+    "name": "Trianz"
+  },
+  {
+    "src": "https://www.anythingwilldo.org/wp-content/uploads/2023/02/punjabifever-awd.jpg",
+    "name": "Punjabi Fever 107.2"
+  },
+  {
+    "src": "https://www.anythingwilldo.org/wp-content/uploads/2023/02/rahiivoyage-awd.jpg",
+    "name": "Rahii Voyage"
+  },
+  {
+    "src": "https://www.anythingwilldo.org/wp-content/uploads/2023/02/slimage-awd.jpg",
+    "name": "Slimage"
+  },
+  {
+    "src": "https://www.anythingwilldo.org/wp-content/uploads/2023/02/srijannaturals.jpg",
+    "name": "Srijan Naturals"
+  },
+  {
+    "src": "https://www.anythingwilldo.org/wp-content/uploads/2023/02/visa-altrav-awd.jpg",
+    "name": "Visa Waltrav"
+  },
+  {
+    "src": "https://www.anythingwilldo.org/wp-content/uploads/2025/10/Siec-logo.png",
+    "name": "Siec india"
+  },
+  {
+    "src": "https://www.anythingwilldo.org/wp-content/uploads/2025/10/Adfactors-PR.png",
+    "name": "Adfactors-PR"
+  },
+  {
+    "src": "https://www.anythingwilldo.org/wp-content/uploads/2025/10/Omega.jpg",
+    "name": "Omega Hotel"
+  },
+  {
+    "src": "https://www.anythingwilldo.org/wp-content/uploads/2025/10/Nehru-World-School.png",
+    "name": "Nehru World School"
+  },
+  {
+    "src": "https://www.anythingwilldo.org/wp-content/uploads/2026/01/Taj-hotel-logo.png",
+    "name": "Taj Hotel"
+  },
+  {
+    "src": "https://www.anythingwilldo.org/wp-content/uploads/2025/09/ms.jpg",
+    "name": "Microsoft"
+  },
+  {
+    "src": "https://www.anythingwilldo.org/wp-content/uploads/2025/09/adobe.jpg",
+    "name": "Adobe"
+  },
+  {
+    "src": "https://www.anythingwilldo.org/wp-content/uploads/2025/08/twilio.webp",
+    "name": "Twilio"
+  },
+  {
+    "src": "https://www.anythingwilldo.org/wp-content/uploads/2025/08/premas.webp",
+    "name": "Premas Life Sciences"
+  },
+  {
+    "src": "https://www.anythingwilldo.org/wp-content/uploads/2025/03/awd-appsoleut.jpg",
+    "name": "Appsoleut Games"
+  }
+]
+
+        // ── Supporter Logo Slider ────────────────────────────
+        document.addEventListener("DOMContentLoaded", () => {
+            const track = document.getElementById("supporter-track");
+            if (!track) return;
+
+            // Function to create logo item
+            const createLogoItem = (company) => {
+                const item = document.createElement("div");
+                item.className = "logo-item";
+                item.innerHTML = `<img src="${company.src}" alt="${company.name}" loading="lazy">`;
+                return item;
+            };
+
+            // Render logos twice for seamless loop
+            const renderLogos = () => {
+                // Clear existing
+                track.innerHTML = "";
+                
+                // Add first set
+                supporter_company.forEach(company => {
+                    track.appendChild(createLogoItem(company));
+                });
+
+                // Add second set for seamless loop
+                supporter_company.forEach(company => {
+                    track.appendChild(createLogoItem(company));
+                });
+
+                // Update CSS variables for the animation
+                const itemCount = supporter_company.length;
+                track.style.setProperty('--item-count', itemCount);
+            };
+
+            renderLogos();
+        });
+    </script>
 </body>
 
 </html>

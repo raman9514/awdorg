@@ -195,7 +195,8 @@
 .header-nav .navbar-brand img {
   height: 60px;
   width: auto;
-  object-fit: contain;
+  -o-object-fit: contain;
+     object-fit: contain;
 }
 @media (max-width: 768px) {
   .header-nav .navbar-brand img {
@@ -470,6 +471,29 @@
   max-width: 800px;
   margin: 0 auto 60px;
 }
+.latest-activities .activity-title {
+  font-size: clamp(1.6rem, 3vw, 2.4rem);
+  font-weight: 800;
+  color: #000000;
+}
+.latest-activities .activity-label {
+  font-size: 0.875rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 2.5px;
+  color: #ab0302;
+  margin-bottom: 5px;
+  display: inline-block;
+}
+.latest-activities .activity-label::after {
+  content: "";
+  display: block;
+  width: 40px;
+  height: 3px;
+  background: linear-gradient(90deg, #ab0302, #ff0200);
+  border-radius: 2px;
+  margin: 6px auto 0;
+}
 
 .activity-card {
   background: #ffffff;
@@ -499,7 +523,8 @@
 .activity-card__image img {
   width: 100%;
   height: 100%;
-  object-fit: cover;
+  -o-object-fit: cover;
+     object-fit: cover;
   transition: transform 0.6s ease;
 }
 .activity-card__date {
@@ -647,8 +672,10 @@
 .supporters-main-card .team-grid .member-card img {
   width: 100%;
   height: 320px;
-  object-fit: cover;
-  object-position: top center;
+  -o-object-fit: cover;
+     object-fit: cover;
+  -o-object-position: top center;
+     object-position: top center;
   display: block;
   transition: transform 0.5s ease;
 }
@@ -711,7 +738,8 @@
   inset: 0;
   width: 100%;
   height: 100%;
-  object-fit: cover;
+  -o-object-fit: cover;
+     object-fit: cover;
 }
 .about-hero-section .hero-title {
   font-size: 3rem;
@@ -1066,7 +1094,8 @@
 .executive-main-card .profile-row .profile-img {
   width: 100%;
   height: 100%;
-  object-fit: cover;
+  -o-object-fit: cover;
+     object-fit: cover;
   filter: grayscale(100%);
   transition: filter 0.3s ease;
 }
@@ -1179,7 +1208,8 @@
 .committee-main-card .profile-row .profile-img {
   width: 100%;
   height: 100%;
-  object-fit: cover;
+  -o-object-fit: cover;
+     object-fit: cover;
   filter: grayscale(100%);
   transition: filter 0.3s ease;
 }
@@ -1313,8 +1343,10 @@
 .faculties-main-card .team-grid .member-card img {
   width: 100%;
   height: 320px;
-  object-fit: cover;
-  object-position: top center;
+  -o-object-fit: cover;
+     object-fit: cover;
+  -o-object-position: top center;
+     object-position: top center;
   display: block;
   transition: transform 0.5s ease;
 }
@@ -1414,7 +1446,8 @@
 .volunteers-main-card .team-container .member-card img {
   width: 100%;
   height: 100%;
-  object-fit: cover;
+  -o-object-fit: cover;
+     object-fit: cover;
   display: block;
   filter: grayscale(100%);
   transition: transform 0.4s ease, filter 0.4s ease;
@@ -1807,7 +1840,8 @@
 .gallery-img {
   width: 100%;
   height: 160px;
-  object-fit: cover;
+  -o-object-fit: cover;
+     object-fit: cover;
   border-radius: 8px;
   margin-bottom: 15px;
   box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
@@ -1882,7 +1916,8 @@
 #pecContainer .pec-card .img-container img {
   width: 100%;
   height: 100%;
-  object-fit: cover;
+  -o-object-fit: cover;
+     object-fit: cover;
   display: block;
   transition: transform 0.5s ease;
 }
@@ -1900,7 +1935,9 @@
   cursor: pointer;
   font-size: 18px;
   z-index: 5;
-  user-select: none;
+  -webkit-user-select: none;
+     -moz-user-select: none;
+          user-select: none;
   opacity: 0;
   transition: all 0.3s ease;
 }
@@ -2060,7 +2097,8 @@
 .elevate-section .card-fixed .img-container img {
   width: 100%;
   height: 100%;
-  object-fit: cover;
+  -o-object-fit: cover;
+     object-fit: cover;
   transition: transform 0.5s ease;
 }
 .elevate-section .card-fixed .img-container:hover img {
@@ -2185,7 +2223,8 @@
   box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
   transition: transform 0.3s ease;
   width: 100%;
-  object-fit: cover;
+  -o-object-fit: cover;
+     object-fit: cover;
   margin-bottom: 2rem;
 }
 .employ-section .img-fluid:hover {
@@ -2294,7 +2333,8 @@
 .feedme-section .card-fixed .img-container img {
   width: 100%;
   height: 100%;
-  object-fit: cover;
+  -o-object-fit: cover;
+     object-fit: cover;
   transition: transform 0.5s ease;
 }
 .feedme-section .card-fixed .img-container:hover img {
@@ -2365,7 +2405,8 @@
 .life-section .card-fixed .img-container img {
   width: 100%;
   height: 100%;
-  object-fit: cover;
+  -o-object-fit: cover;
+     object-fit: cover;
   transition: transform 0.5s ease;
 }
 .life-section .card-fixed .img-container:hover img {
@@ -2462,7 +2503,8 @@
 .milkyway-section .card-fixed .img-container img {
   width: 100%;
   height: 100%;
-  object-fit: cover;
+  -o-object-fit: cover;
+     object-fit: cover;
   transition: transform 0.5s ease;
 }
 .milkyway-section .card-fixed .img-container:hover img {
@@ -2541,7 +2583,8 @@
 .ration-section .card-fixed .img-container img {
   width: 100%;
   height: 100%;
-  object-fit: cover;
+  -o-object-fit: cover;
+     object-fit: cover;
   transition: transform 0.5s ease;
 }
 .ration-section .card-fixed .img-container:hover img {
@@ -2613,7 +2656,8 @@
 .projectpro-section .card-fixed .img-container img {
   width: 100%;
   height: 100%;
-  object-fit: cover;
+  -o-object-fit: cover;
+     object-fit: cover;
   transition: transform 0.5s ease;
 }
 .projectpro-section .card-fixed .img-container:hover img {
@@ -2681,7 +2725,8 @@
   width: 140px;
   max-width: 100%;
   height: auto;
-  object-fit: contain;
+  -o-object-fit: contain;
+     object-fit: contain;
   filter: grayscale(100%);
   transition: filter 0.3s ease, transform 0.3s ease;
 }
@@ -2700,7 +2745,8 @@
   width: calc(33.333% - 14px);
   max-width: 100%;
   height: auto;
-  object-fit: cover;
+  -o-object-fit: cover;
+     object-fit: cover;
   border-radius: 8px;
   box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
   transition: transform 0.3s ease;
@@ -2777,7 +2823,8 @@
   width: 140px;
   max-width: 100%;
   height: auto;
-  object-fit: contain;
+  -o-object-fit: contain;
+     object-fit: contain;
   filter: grayscale(100%);
   transition: filter 0.3s ease, transform 0.3s ease;
   opacity: 0.7;
@@ -2799,7 +2846,8 @@
   width: calc(33.333% - 16px);
   max-width: 100%;
   height: auto;
-  object-fit: cover;
+  -o-object-fit: cover;
+     object-fit: cover;
   border-radius: 8px;
   box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
   transition: all 0.3s ease;
@@ -2887,7 +2935,8 @@
 .students-main-card .students-grid .student-card .img-wrapper img {
   width: 100%;
   height: 100%;
-  object-fit: cover;
+  -o-object-fit: cover;
+     object-fit: cover;
   transition: transform 0.5s ease;
 }
 .students-main-card .students-grid .student-card .student-info {
@@ -3006,7 +3055,8 @@
   width: 140px;
   max-width: 100%;
   height: auto;
-  object-fit: contain;
+  -o-object-fit: contain;
+     object-fit: contain;
   filter: grayscale(100%);
   transition: filter 0.3s ease, transform 0.3s ease;
   opacity: 0.7;
@@ -3122,7 +3172,8 @@
   width: 140px;
   max-width: 100%;
   height: auto;
-  object-fit: contain;
+  -o-object-fit: contain;
+     object-fit: contain;
   filter: grayscale(100%);
   transition: filter 0.3s ease, transform 0.3s ease;
   opacity: 0.7;
@@ -3196,6 +3247,127 @@
   }
 }
 
+.supporters-section {
+  padding: 80px 0;
+  background-color: #fff;
+  overflow: hidden;
+}
+.supporters-section__header {
+  text-align: center;
+  margin-bottom: 60px;
+}
+.supporters-section .activity-title {
+  font-size: clamp(1.6rem, 3vw, 2.4rem);
+  font-weight: 800;
+  color: #000000;
+}
+.supporters-section .activity-label {
+  font-size: 0.875rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 2.5px;
+  color: #ab0302;
+  margin-bottom: 5px;
+  display: inline-block;
+}
+.supporters-section .activity-label::after {
+  content: "";
+  display: block;
+  width: 40px;
+  height: 3px;
+  background: linear-gradient(90deg, #ab0302, #ff0200);
+  border-radius: 2px;
+  margin: 6px auto 0;
+}
+.supporters-section .slider-container {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+  padding: 20px 0;
+}
+.supporters-section .slider-container::before, .supporters-section .slider-container::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  width: 150px;
+  height: 100%;
+  z-index: 2;
+}
+.supporters-section .slider-container::before {
+  left: 0;
+  background: linear-gradient(to right, #fff, transparent);
+}
+.supporters-section .slider-container::after {
+  right: 0;
+  background: linear-gradient(to left, #fff, transparent);
+}
+.supporters-section .logo-track {
+  display: flex;
+  width: calc(500px * var(--item-count, 12));
+  animation: scroll 120s linear infinite;
+}
+@keyframes scroll {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(calc(-250px * var(--item-count, 12)));
+  }
+}
+.supporters-section .logo-track:hover {
+  animation-play-state: paused;
+}
+.supporters-section .logo-item {
+  flex: 0 0 250px;
+  height: 120px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 30px;
+}
+.supporters-section .logo-item img {
+  max-width: 100%;
+  max-height: 80px;
+  -o-object-fit: contain;
+     object-fit: contain;
+  filter: grayscale(100%);
+  opacity: 0.6;
+  transition: all 0.3s ease;
+}
+.supporters-section .logo-item img:hover {
+  filter: grayscale(0%);
+  opacity: 1;
+  transform: scale(1.1);
+}
+
+@media (max-width: 768px) {
+  .supporters-section {
+    padding: 40px 0;
+  }
+  .supporters-section .logo-item {
+    flex: 0 0 180px;
+    height: 80px;
+    padding: 0 20px;
+  }
+  .supporters-section .logo-item img {
+    max-height: 50px;
+  }
+  .supporters-section .logo-track {
+    width: 4320px;
+  }
+  @keyframes scroll {
+    0% {
+      transform: translateX(0);
+    }
+    100% {
+      transform: translateX(-2160px);
+    }
+  }
+  .supporters-section .slider-container::before,
+  .supporters-section .slider-container::after {
+    width: 50px;
+  }
+}
 .hero-section {
   position: relative;
   height: 100vh;
@@ -3210,7 +3382,8 @@
   left: 0;
   width: 100%;
   height: 100%;
-  object-fit: cover;
+  -o-object-fit: cover;
+     object-fit: cover;
   z-index: -2;
 }
 .hero-section .hero-overlay {
@@ -3253,7 +3426,8 @@
 .about-card__logo img {
   width: 160px;
   height: 160px;
-  object-fit: contain;
+  -o-object-fit: contain;
+     object-fit: contain;
   border-radius: 12px;
   background: #ffffff;
   padding: 10px;
@@ -3450,7 +3624,8 @@
 .campaign-card__image img {
   width: 100%;
   height: 100%;
-  object-fit: cover;
+  -o-object-fit: cover;
+     object-fit: cover;
   transition: transform 0.6s ease;
 }
 .campaign-card__image::after {
@@ -3587,7 +3762,8 @@
 }
 #activityCarousel .carousel-inner img {
   height: clamp(300px, 50vh, 500px);
-  object-fit: cover;
+  -o-object-fit: cover;
+     object-fit: cover;
   filter: brightness(0.85);
 }
 #activityCarousel .carousel-caption {
@@ -3793,6 +3969,29 @@
   background-color: #ab0302;
   border-radius: 2px;
 }
+.edu-centers-section .edu-centers-section__title {
+  font-size: clamp(1.6rem, 3vw, 2.4rem);
+  font-weight: 800;
+  color: #000000;
+}
+.edu-centers-section .edu-centers-section__label {
+  font-size: 0.875rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 2.5px;
+  color: #ab0302;
+  margin-bottom: 5px;
+  display: inline-block;
+}
+.edu-centers-section .edu-centers-section__label::after {
+  content: "";
+  display: block;
+  width: 40px;
+  height: 3px;
+  background: linear-gradient(90deg, #ab0302, #ff0200);
+  border-radius: 2px;
+  margin: 6px auto 0;
+}
 .edu-centers-section__btn {
   padding: 12px 28px;
   font-weight: 600;
@@ -3830,7 +4029,8 @@
 .edu-gallery__item img {
   width: 100%;
   height: 100%;
-  object-fit: cover;
+  -o-object-fit: cover;
+     object-fit: cover;
   transition: transform 0.6s ease;
 }
 .edu-gallery__item::after {
@@ -3985,6 +4185,4 @@
   letter-spacing: 1px;
   margin-bottom: 0;
   opacity: 0.9;
-}
-
-/*# sourceMappingURL=style.css.map */
+}/*# sourceMappingURL=style.css.map */
